@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericEntertainmentIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M8 5v14l11-7z"/>
+  </svg>
+);
+
+export const ENTERTAINMENT_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Netflix', url: 'https://www.netflix.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'Amazon Prime Video', url: 'https://www.primevideo.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'Disney+', url: 'https://www.disneyplus.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'HBO Max (Max)', url: 'https://www.max.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'Apple TV+', url: 'https://tv.apple.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'Hulu', url: 'https://www.hulu.com', category: 'Streaming Services', icon: genericEntertainmentIcon },
+    { name: 'YouTube', url: 'https://www.youtube.com', category: 'Video Platforms', icon: genericEntertainmentIcon },
+    { name: 'TikTok', url: 'https://www.tiktok.com', category: 'Video Platforms', icon: genericEntertainmentIcon },
+    { name: 'Spotify', url: 'https://www.spotify.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'Apple Music', url: 'https://music.apple.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'YouTube Music', url: 'https://music.youtube.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'SoundCloud', url: 'https://soundcloud.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'Bandcamp', url: 'https://bandcamp.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'IMDb', url: 'https://www.imdb.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Rotten Tomatoes', url: 'https://www.rottentomatoes.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Metacritic', url: 'https://www.metacritic.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Letterboxd', url: 'https://letterboxd.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'TV Guide', url: 'https://www.tvguide.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Variety', url: 'https://variety.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'The Hollywood Reporter', url: 'https://www.hollywoodreporter.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Deadline Hollywood', url: 'https://deadline.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Entertainment Weekly', url: 'https://ew.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Pitchfork', url: 'https://pitchfork.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'Rolling Stone', url: 'https://www.rollingstone.com', category: 'Reviews & News', icon: genericEntertainmentIcon },
+    { name: 'Billboard', url: 'https://www.billboard.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'AllMusic', url: 'https://www.allmusic.com', category: 'Music & Audio', icon: genericEntertainmentIcon },
+    { name: 'GameSpot', url: 'https://www.gamespot.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'IGN', url: 'https://www.ign.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Polygon', url: 'https://www.polygon.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Kotaku', url: 'https://kotaku.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Eurogamer', url: 'https://www.eurogamer.net', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Steam', url: 'https://store.steampowered.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Epic Games Store', url: 'https://store.epicgames.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Xbox Games Store', url: 'https://www.xbox.com/games', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'PlayStation Store', url: 'https://store.playstation.com', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Nintendo eShop', url: 'https://www.nintendo.com/store', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Twitch', url: 'https://www.twitch.tv', category: 'Gaming', icon: genericEntertainmentIcon },
+    { name: 'Crunchyroll', url: 'https://www.crunchyroll.com', category: 'Anime & Animation', icon: genericEntertainmentIcon },
+    { name: 'Funimation', url: 'https://www.funimation.com', category: 'Anime & Animation', icon: genericEntertainmentIcon },
+    { name: 'Dailymotion', url: 'https://www.dailymotion.com', category: 'Video Platforms', icon: genericEntertainmentIcon },
+    { name: 'Vimeo', url: 'https://vimeo.com', category: 'Video Platforms', icon: genericEntertainmentIcon },
+    { name: 'BuzzFeed Entertainment', url: 'https://www.buzzfeed.com/entertainment', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'Complex', url: 'https://www.complex.com', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'Vice', url: 'https://www.vice.com/en/topic/entertainment', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'MTV News', url: 'https://www.mtv.com/news', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'E! News', url: 'https://www.eonline.com', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'People Magazine', url: 'https://people.com', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'TMZ', url: 'https://www.tmz.com', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'Celebrity Net Worth', url: 'https://www.celebritynetworth.com', category: 'Pop Culture & News', icon: genericEntertainmentIcon },
+    { name: 'FanFiction.net', url: 'https://www.fanfiction.net', category: 'Fan Content', icon: genericEntertainmentIcon },
+];

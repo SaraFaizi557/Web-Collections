@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericPakistanGovIcon = (
+    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+        <path d="M18.2,11.53c-1.89-4.2-6.13-7.15-11-7.15A7.49,7.49,0,0,0,12.06,20a7.35,7.35,0,0,0,4.6-1.55,6.58,6.58,0,0,1-3.11-4.5,6.6,6.6,0,0,1,4.65-8.42ZM17.7,11.22l-1.4-1,1.4-1-1.74.39.39-1.74-1,1.4-1-1.4.39,1.74-1.74-.39,1.4,1-1.4,1,1.74-.39-.39,1.74,1-1.4,1,1.4-.39-1.74,1.74.39Z"/>
+    </svg>
+);
+
+export const PAKISTAN_GOVERNMENT_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Government of Pakistan', url: 'https://www.pakistan.gov.pk', category: 'Executive & Legislative', icon: genericPakistanGovIcon },
+    { name: 'President of Pakistan', url: 'https://president.gov.pk', category: 'Executive & Legislative', icon: genericPakistanGovIcon },
+    { name: 'Prime Minister’s Office', url: 'https://www.pmo.gov.pk', category: 'Executive & Legislative', icon: genericPakistanGovIcon },
+    { name: 'National Assembly of Pakistan', url: 'https://na.gov.pk', category: 'Executive & Legislative', icon: genericPakistanGovIcon },
+    { name: 'Senate of Pakistan', url: 'https://senate.gov.pk', category: 'Executive & Legislative', icon: genericPakistanGovIcon },
+    { name: 'Election Commission (ECP)', url: 'https://ecp.gov.pk', category: 'Regulatory & Commissions', icon: genericPakistanGovIcon },
+    { name: 'Supreme Court of Pakistan', url: 'https://www.supremecourt.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Federal Shariat Court', url: 'https://fsc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Lahore High Court', url: 'https://lhc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Islamabad High Court', url: 'https://ihc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Sindh High Court', url: 'https://shc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Peshawar High Court', url: 'https://phc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Balochistan High Court', url: 'https://bhc.gov.pk', category: 'Judiciary', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Foreign Affairs', url: 'https://mofa.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Interior', url: 'https://interior.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Finance', url: 'https://finance.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'State Bank of Pakistan', url: 'https://www.sbp.org.pk', category: 'Finance & Revenue', icon: genericPakistanGovIcon },
+    { name: 'SECP', url: 'https://www.secp.gov.pk', category: 'Finance & Revenue', icon: genericPakistanGovIcon },
+    { name: 'Federal Board of Revenue (FBR)', url: 'https://www.fbr.gov.pk', category: 'Finance & Revenue', icon: genericPakistanGovIcon },
+    { name: 'Inland Revenue Service (IRS)', url: 'https://iris.fbr.gov.pk', category: 'Finance & Revenue', icon: genericPakistanGovIcon },
+    { name: 'Federal Investigation Agency (FIA)', url: 'https://fia.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Rangers', url: 'https://rangers.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Frontier Corps', url: 'https://fc.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Defense', url: 'https://mod.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Army', url: 'https://www.pakarmy.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Navy', url: 'https://www.paknavy.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Air Force', url: 'https://www.paf.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Inter-Services Intelligence (ISI)', url: 'https://www.pakarmy.gov.pk', category: 'Law Enforcement & Defense', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Information', url: 'https://mib.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Television (PTV)', url: 'https://www.ptv.com.pk', category: 'Information & Media', icon: genericPakistanGovIcon },
+    { name: 'Radio Pakistan', url: 'https://radio.gov.pk', category: 'Information & Media', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Education', url: 'https://education.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Higher Education Commission (HEC)', url: 'https://hec.gov.pk', category: 'Education & Training', icon: genericPakistanGovIcon },
+    { name: 'NAVTTC', url: 'https://navttc.gov.pk', category: 'Education & Training', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Health', url: 'https://health.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'DRAP', url: 'https://www.drap.gov.pk', category: 'Regulatory & Commissions', icon: genericPakistanGovIcon },
+    { name: 'National Institute of Health (NIH)', url: 'https://www.nih.org.pk', category: 'Health & Science', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Science & Technology', url: 'https://science.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'SUPARCO', url: 'https://suparco.gov.pk', category: 'Health & Science', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Meteorological Dept.', url: 'https://met.gov.pk', category: 'Health & Science', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Climate Change', url: 'https://mcc.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Pakistan EPA', url: 'https://epa.gov.pk', category: 'Health & Science', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Railways', url: 'https://railways.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Pakistan Railways', url: 'https://www.pakrail.gov.pk', category: 'Infrastructure & Transport', icon: genericPakistanGovIcon },
+    { name: 'Ministry of Maritime Affairs', url: 'https://maritime.gov.pk', category: 'Ministries', icon: genericPakistanGovIcon },
+    { name: 'Port Qasim Authority', url: 'https://pqa.gov.pk', category: 'Infrastructure & Transport', icon: genericPakistanGovIcon },
+    { name: 'Karachi Port Trust (KPT)', url: 'https://kpt.gov.pk', category: 'Infrastructure & Transport', icon: genericPakistanGovIcon },
+    { name: 'Civil Aviation Authority (CAA)', url: 'https://www.caapakistan.com.pk', category: 'Infrastructure & Transport', icon: genericPakistanGovIcon },
+    { name: 'NADRA', url: 'https://www.nadra.gov.pk', category: 'Citizen Services', icon: genericPakistanGovIcon },
+    { name: 'e-Rozgar & Digital Pakistan', url: 'https://it.punjab.gov.pk', category: 'Citizen Services', icon: genericPakistanGovIcon },
+];

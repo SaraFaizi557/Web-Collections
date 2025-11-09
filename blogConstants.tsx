@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericBlogIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm0-4h-6V7h6v6z"/>
+  </svg>
+);
+
+export const BLOG_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'TechCrunch', url: 'https://techcrunch.com', category: 'Technology', icon: genericBlogIcon },
+    { name: 'Mashable', url: 'https://mashable.com', category: 'Technology', icon: genericBlogIcon },
+    { name: 'The Verge', url: 'https://www.theverge.com', category: 'Technology', icon: genericBlogIcon },
+    { name: 'Lifehacker', url: 'https://lifehacker.com', category: 'Lifestyle & Productivity', icon: genericBlogIcon },
+    { name: 'Smashing Magazine', url: 'https://www.smashingmagazine.com', category: 'Web Design & Dev', icon: genericBlogIcon },
+    { name: 'A List Apart', url: 'https://alistapart.com', category: 'Web Design & Dev', icon: genericBlogIcon },
+    { name: 'ProBlogger', url: 'https://problogger.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Neil Patel’s Blog', url: 'https://neilpatel.com/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'HubSpot Blog', url: 'https://blog.hubspot.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Copyblogger', url: 'https://copyblogger.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Smart Passive Income', url: 'https://www.smartpassiveincome.com', category: 'Business & Finance', icon: genericBlogIcon },
+    { name: 'Zen Habits', url: 'https://zenhabits.net', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'Mark Manson’s Blog', url: 'https://markmanson.net', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'Wait But Why', url: 'https://waitbutwhy.com', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'Farnam Street', url: 'https://fs.blog', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'The Muse', url: 'https://www.themuse.com/advice', category: 'Career & Workplace', icon: genericBlogIcon },
+    { name: 'Bustle', url: 'https://www.bustle.com', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'Refinery29', url: 'https://www.refinery29.com', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'Goats and Soda (NPR)', url: 'https://www.npr.org/sections/goatsandsoda', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'The Atlantic - Ideas', url: 'https://www.theatlantic.com/ideas', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'Medium', url: 'https://medium.com', category: 'Content Platform', icon: genericBlogIcon },
+    { name: 'Substack', url: 'https://substack.com', category: 'Content Platform', icon: genericBlogIcon },
+    { name: 'TED Blog', url: 'https://blog.ted.com', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'Khan Academy Blog', url: 'https://blog.khanacademy.org', category: 'Education', icon: genericBlogIcon },
+    { name: 'Coursera Blog', url: 'https://www.coursera.org/blog', category: 'Education', icon: genericBlogIcon },
+    { name: 'Buffer Blog', url: 'https://buffer.com/resources', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Hootsuite Blog', url: 'https://www.hootsuite.com/resources/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'HubSpot Marketing Blog', url: 'https://blog.hubspot.com/marketing', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Moz Blog', url: 'https://moz.com/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Search Engine Journal', url: 'https://www.searchenginejournal.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Content Marketing Institute', url: 'https://contentmarketinginstitute.com/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Neil Patel’s SEO Blog', url: 'https://neilpatel.com/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Ann Handley’s Blog', url: 'https://annhandley.com/blog', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'The Blog That Sells', url: 'https://theblogthatsells.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'Seth Godin’s Blog', url: 'https://sethgodin.typepad.com', category: 'Business & Marketing', icon: genericBlogIcon },
+    { name: 'James Clear', url: 'https://jamesclear.com', category: 'Personal Development', icon: genericBlogIcon },
+    { name: 'NerdWallet', url: 'https://www.nerdwallet.com/article/finance', category: 'Business & Finance', icon: genericBlogIcon },
+    { name: 'The Balance', url: 'https://www.thebalance.com', category: 'Business & Finance', icon: genericBlogIcon },
+    { name: 'Investopedia - Blog', url: 'https://www.investopedia.com/news', category: 'Business & Finance', icon: genericBlogIcon },
+    { name: 'Personal Finance for Millennials', url: 'https://personalfinanceformillennials.com', category: 'Business & Finance', icon: genericBlogIcon },
+    { name: 'The Everygirl', url: 'https://theeverygirl.com', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'Brit + Co', url: 'https://www.brit.co', category: 'Lifestyle & Culture', icon: genericBlogIcon },
+    { name: 'Tasty', url: 'https://tasty.co', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'Serious Eats', url: 'https://www.seriouseats.com', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'The Kitchn', url: 'https://www.thekitchn.com', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'Travel + Leisure - Blog', url: 'https://www.travelandleisure.com/travel-news', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'Nomadic Matt', url: 'https://nomadicmatt.com', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'The Blonde Abroad', url: 'https://theblondeabroad.com', category: 'Food & Travel', icon: genericBlogIcon },
+    { name: 'Mindful', url: 'https://www.mindful.org', category: 'Health & Wellness', icon: genericBlogIcon },
+    { name: 'Healthline - Blog', url: 'https://www.healthline.com/health-blog', category: 'Health & Wellness', icon: genericBlogIcon },
+];

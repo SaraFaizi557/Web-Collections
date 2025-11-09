@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericUniversityIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 8.44L4.53 8.04 12 5.09l7.47 2.95L12 11.44z"/>
+  </svg>
+);
+
+export const UNIVERSITY_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Massachusetts Institute of Technology (MIT)', url: 'https://web.mit.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Stanford University', url: 'https://www.stanford.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Harvard University', url: 'https://www.harvard.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'California Institute of Technology (Caltech)', url: 'https://www.caltech.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Oxford', url: 'https://www.ox.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Cambridge', url: 'https://www.cam.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'ETH Zurich', url: 'https://ethz.ch', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Imperial College London', url: 'https://www.imperial.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Chicago', url: 'https://www.uchicago.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University College London (UCL)', url: 'https://www.ucl.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'National University of Singapore (NUS)', url: 'https://www.nus.edu.sg', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Princeton University', url: 'https://www.princeton.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Nanyang Technological University (NTU)', url: 'https://www.ntu.edu.sg', category: 'Global', icon: genericUniversityIcon },
+    { name: 'EPFL', url: 'https://www.epfl.ch', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Tsinghua University', url: 'https://www.tsinghua.edu.cn/en/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Pennsylvania', url: 'https://www.upenn.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Yale University', url: 'https://www.yale.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of Edinburgh', url: 'https://www.ed.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Columbia University', url: 'https://www.columbia.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Peking University', url: 'https://english.pku.edu.cn', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Tokyo', url: 'https://www.u-tokyo.ac.jp/en/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Cornell University', url: 'https://www.cornell.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of Hong Kong (HKU)', url: 'https://www.hku.hk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Michigan-Ann Arbor', url: 'https://umich.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Johns Hopkins University', url: 'https://www.jhu.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Toronto', url: 'https://www.utoronto.ca', category: 'Global', icon: genericUniversityIcon },
+    { name: 'McGill University', url: 'https://www.mcgill.ca', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Australian National University (ANU)', url: 'https://www.anu.edu.au', category: 'Global', icon: genericUniversityIcon },
+    { name: 'King\'s College London', url: 'https://www.kcl.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Kyoto University', url: 'https://www.kyoto-u.ac.jp/en', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Seoul National University', url: 'https://en.snu.ac.kr', category: 'Global', icon: genericUniversityIcon },
+    { name: 'New York University (NYU)', url: 'https://www.nyu.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Fudan University', url: 'https://www.fudan.edu.cn/en/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of California, Berkeley (UCB)', url: 'https://www.berkeley.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of Melbourne', url: 'https://www.unimelb.edu.au', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of Sydney', url: 'https://www.sydney.edu.au', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of New South Wales (UNSW Sydney)', url: 'https://www.unsw.edu.au', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Zhejiang University', url: 'https://www.zju.edu.cn/english/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of California, Los Angeles (UCLA)', url: 'https://www.ucla.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'KAIST - Korea Advanced Institute of Science & Technology', url: 'https://www.kaist.ac.kr/en/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'The University of Manchester', url: 'https://www.manchester.ac.uk', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of British Columbia', url: 'https://www.ubc.ca', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Shanghai Jiao Tong University', url: 'https://en.sjtu.edu.cn', category: 'Global', icon: genericUniversityIcon },
+    { name: 'PSL Research University', url: 'https://www.psl.eu/en', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Technical University of Munich', url: 'https://www.tum.de/en/', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Duke University', url: 'https://duke.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Carnegie Mellon University', url: 'https://www.cmu.edu', category: 'Global', icon: genericUniversityIcon },
+    { name: 'University of Amsterdam', url: 'https://www.uva.nl/en', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Tokyo Institute of Technology', url: 'https://www.titech.ac.jp/english', category: 'Global', icon: genericUniversityIcon },
+    { name: 'Delft University of Technology', url: 'https://www.tudelft.nl/en/', category: 'Global', icon: genericUniversityIcon },
+];

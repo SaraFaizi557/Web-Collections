@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericEducationalIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 8.44L4.53 8.04 12 5.09l7.47 2.95L12 11.44zM1.5 13.6v4.8c0 .8.8 1.6 1.6 1.6h18.8c.8 0 1.6-.8 1.6-1.6v-4.8c-.8 0-1.6.8-1.6 1.6v3.2H3.1v-3.2c0-.8-.8-1.6-1.6-1.6z"/>
+  </svg>
+);
+
+export const EDUCATIONAL_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Khan Academy', url: 'https://www.khanacademy.org', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Coursera', url: 'https://www.coursera.org', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'edX', url: 'https://www.edx.org', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'MIT OpenCourseWare', url: 'https://ocw.mit.edu', category: 'University Resources', icon: genericEducationalIcon },
+    { name: 'Stanford Online', url: 'https://online.stanford.edu', category: 'University Resources', icon: genericEducationalIcon },
+    { name: 'Harvard Online Learning', url: 'https://online-learning.harvard.edu', category: 'University Resources', icon: genericEducationalIcon },
+    { name: 'Udemy', url: 'https://www.udemy.com', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'FutureLearn', url: 'https://www.futurelearn.com', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'Codecademy', url: 'https://www.codecademy.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Duolingo', url: 'https://www.duolingo.com', category: 'Languages', icon: genericEducationalIcon },
+    { name: 'CrashCourse (YouTube)', url: 'https://www.youtube.com/user/crashcourse', category: 'Content & Curation', icon: genericEducationalIcon },
+    { name: 'PBS LearningMedia', url: 'https://www.pbslearningmedia.org', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'National Geographic Education', url: 'https://education.nationalgeographic.org', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'Quizlet', url: 'https://quizlet.com', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'ChemGuide', url: 'https://www.chemguide.co.uk', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'The Physics Classroom', url: 'https://www.physicsclassroom.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Wolfram Alpha', url: 'https://www.wolframalpha.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'JSTOR', url: 'https://www.jstor.org', category: 'Humanities & Arts', icon: genericEducationalIcon },
+    { name: 'Google Scholar', url: 'https://scholar.google.com', category: 'Tools & Reference', icon: genericEducationalIcon },
+    { name: 'OpenStax', url: 'https://openstax.org', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'CK-12 Foundation', url: 'https://www.ck12.org', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'Khan Academy Kids', url: 'https://www.khanacademy.org/khan-academy-kids', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'BBC Bitesize', url: 'https://www.bbc.co.uk/bitesize', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'NASA Education', url: 'https://www.nasa.gov/education', category: 'Science & Nature', icon: genericEducationalIcon },
+    { name: 'NOAA Education', url: 'https://www.noaa.gov/education', category: 'Science & Nature', icon: genericEducationalIcon },
+    { name: 'NASA’s Eyes', url: 'https://eyes.nasa.gov', category: 'Science & Nature', icon: genericEducationalIcon },
+    { name: 'BioInteractive (HHMI)', url: 'https://www.biointeractive.org', category: 'Science & Nature', icon: genericEducationalIcon },
+    { name: 'PhET Interactive Simulations', url: 'https://phet.colorado.edu', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'LibreTexts', url: 'https://libretexts.org', category: 'Tools & Reference', icon: genericEducationalIcon },
+    { name: 'Project Gutenberg', url: 'https://www.gutenberg.org', category: 'Humanities & Arts', icon: genericEducationalIcon },
+    { name: 'Internet Archive', url: 'https://openlibrary.org', category: 'Humanities & Arts', icon: genericEducationalIcon },
+    { name: 'TED-Ed', url: 'https://ed.ted.com', category: 'Content & Curation', icon: genericEducationalIcon },
+    { name: 'Brilliant', url: 'https://brilliant.org', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Art of Problem Solving (AoPS)', url: 'https://artofproblemsolving.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Coursera for Campus', url: 'https://www.coursera.org/for-campus', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'Saylor Academy', url: 'https://www.saylor.org', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'Alison', url: 'https://alison.com', category: 'MOOCs & Platforms', icon: genericEducationalIcon },
+    { name: 'Class Central', url: 'https://www.classcentral.com', category: 'Content & Curation', icon: genericEducationalIcon },
+    { name: 'edutopia', url: 'https://www.edutopia.org', category: 'K-12 & General Learning', icon: genericEducationalIcon },
+    { name: 'TeachThought', url: 'https://www.teachthought.com', category: 'Content & Curation', icon: genericEducationalIcon },
+    { name: 'The Learning Network (NYTimes)', url: 'https://www.nytimes.com/section/learning', category: 'Content & Curation', icon: genericEducationalIcon },
+    { name: 'BBC Learning English', url: 'https://www.bbc.co.uk/learningenglish', category: 'Languages', icon: genericEducationalIcon },
+    { name: 'LingQ', url: 'https://www.lingq.com', category: 'Languages', icon: genericEducationalIcon },
+    { name: 'Memrise', url: 'https://www.memrise.com', category: 'Languages', icon: genericEducationalIcon },
+    { name: 'AnkiWeb', url: 'https://apps.ankiweb.net', category: 'Tools & Reference', icon: genericEducationalIcon },
+    { name: 'Mathway', url: 'https://www.mathway.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'Desmos', url: 'https://www.desmos.com', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'GeoGebra', url: 'https://www.geogebra.org', category: 'STEM', icon: genericEducationalIcon },
+    { name: 'World History Project (OPH)', url: 'https://www.worldhistoryproject.org', category: 'Humanities & Arts', icon: genericEducationalIcon },
+    { name: 'Digital Public Library of America (DPLA)', url: 'https://dp.la', category: 'Humanities & Arts', icon: genericEducationalIcon },
+];

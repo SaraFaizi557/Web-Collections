@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericInformationalIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M20 2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM4 18V6h1v12H4zm3 0V6h1v12H7zm3 0V6h7v12h-7z"/>
+  </svg>
+);
+
+export const INFORMATIONAL_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Wikipedia', url: 'https://www.wikipedia.org', category: 'General Reference', icon: genericInformationalIcon },
+    { name: 'Encyclopædia Britannica', url: 'https://www.britannica.com', category: 'General Reference', icon: genericInformationalIcon },
+    { name: 'National Geographic', url: 'https://www.nationalgeographic.com', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'BBC News', url: 'https://www.bbc.com/news', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'The New York Times - Learning', url: 'https://www.nytimes.com/section/learning', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'CNN - Education & Science', url: 'https://www.cnn.com/education', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'Reuters', url: 'https://www.reuters.com', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'Associated Press (AP News)', url: 'https://apnews.com', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'Library of Congress', url: 'https://www.loc.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'Smithsonian Institution', url: 'https://www.si.edu', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'NASA - Public Information', url: 'https://www.nasa.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'NOAA', url: 'https://www.noaa.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'CDC', url: 'https://www.cdc.gov', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'WHO', url: 'https://www.who.int', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'UNESCO', url: 'https://en.unesco.org', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'World Bank - Data & Reports', url: 'https://www.worldbank.org', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'IMF', url: 'https://www.imf.org', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'Pew Research Center', url: 'https://www.pewresearch.org', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'Statista', url: 'https://www.statista.com', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'OECD', url: 'https://www.oecd.org', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'US GPO', url: 'https://www.gpo.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'Congress.gov', url: 'https://www.congress.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'White House', url: 'https://www.whitehouse.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'National Archives (US)', url: 'https://www.archives.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'History.com', url: 'https://www.history.com', category: 'History & Humanities', icon: genericInformationalIcon },
+    { name: 'Ancient History Encyclopedia', url: 'https://www.ancient.eu', category: 'History & Humanities', icon: genericInformationalIcon },
+    { name: 'The History Channel', url: 'https://www.history.com/news', category: 'History & Humanities', icon: genericInformationalIcon },
+    { name: 'Britannica Kids', url: 'https://www.britannica.com/kids', category: 'General Reference', icon: genericInformationalIcon },
+    { name: 'KidsHealth', url: 'https://kidshealth.org', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'MedlinePlus', url: 'https://medlineplus.gov', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'Mayo Clinic', url: 'https://www.mayoclinic.org', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'WebMD', url: 'https://www.webmd.com', category: 'Health & Medicine', icon: genericInformationalIcon },
+    { name: 'ScienceDaily', url: 'https://www.sciencedaily.com', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'Nature - News & Comment', url: 'https://www.nature.com/nature/news', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'Science Magazine (AAAS)', url: 'https://www.science.org/news', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'Physics Today', url: 'https://physicstoday.scitation.org', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'NASA’s Climate Kids', url: 'https://climatekids.nasa.gov', category: 'Science & Nature', icon: genericInformationalIcon },
+    { name: 'USGS', url: 'https://www.usgs.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'National Park Service', url: 'https://www.nps.gov', category: 'Government & Organizations', icon: genericInformationalIcon },
+    { name: 'Digital Public Library of America', url: 'https://dp.la', category: 'Digital Libraries', icon: genericInformationalIcon },
+    { name: 'Internet Archive', url: 'https://archive.org/web/', category: 'Digital Libraries', icon: genericInformationalIcon },
+    { name: 'Project Gutenberg', url: 'https://www.gutenberg.org', category: 'Digital Libraries', icon: genericInformationalIcon },
+    { name: 'Open Library', url: 'https://openlibrary.org', category: 'Digital Libraries', icon: genericInformationalIcon },
+    { name: 'Stanford Encyclopedia of Philosophy', url: 'https://plato.stanford.edu', category: 'History & Humanities', icon: genericInformationalIcon },
+    { name: 'Stanford Encyclopedia of Economics', url: 'https://econworld.org', category: 'Data & Research', icon: genericInformationalIcon },
+    { name: 'The Conversation', url: 'https://theconversation.com', category: 'News & Media', icon: genericInformationalIcon },
+    { name: 'TED Talks', url: 'https://www.ted.com/talks', category: 'Content & Curation', icon: genericInformationalIcon },
+    { name: 'CrashCourse (YouTube)', url: 'https://www.youtube.com/user/crashcourse', category: 'Content & Curation', icon: genericInformationalIcon },
+    { name: 'BBC Bitesize', url: 'https://www.bbc.co.uk/bitesize', category: 'General Reference', icon: genericInformationalIcon },
+    { name: 'Encyclopedia.com', url: 'https://www.encyclopedia.com', category: 'General Reference', icon: genericInformationalIcon },
+];

@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericNonprofitIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+  </svg>
+);
+
+export const NONPROFIT_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Red Cross', url: 'https://www.redcross.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'UNICEF', url: 'https://www.unicef.org', category: 'Children & Youth', icon: genericNonprofitIcon },
+    { name: 'Doctors Without Borders', url: 'https://www.doctorswithoutborders.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'World Health Organization', url: 'https://www.who.int', category: 'Health & Research', icon: genericNonprofitIcon },
+    { name: 'Amnesty International', url: 'https://www.amnesty.org', category: 'Civil & Human Rights', icon: genericNonprofitIcon },
+    { name: 'Human Rights Watch', url: 'https://www.hrw.org', category: 'Civil & Human Rights', icon: genericNonprofitIcon },
+    { name: 'ACLU', url: 'https://www.aclu.org', category: 'Civil & Human Rights', icon: genericNonprofitIcon },
+    { name: 'WWF', url: 'https://www.worldwildlife.org', category: 'Environmental', icon: genericNonprofitIcon },
+    { name: 'The Nature Conservancy', url: 'https://www.nature.org', category: 'Environmental', icon: genericNonprofitIcon },
+    { name: 'Sierra Club', url: 'https://www.sierraclub.org', category: 'Environmental', icon: genericNonprofitIcon },
+    { name: 'Greenpeace', url: 'https://www.greenpeace.org', category: 'Environmental', icon: genericNonprofitIcon },
+    { name: 'Audubon Society', url: 'https://www.audubon.org', category: 'Environmental', icon: genericNonprofitIcon },
+    { name: 'St. Jude Children’s Research Hospital', url: 'https://www.stjude.org', category: 'Health & Research', icon: genericNonprofitIcon },
+    { name: 'American Cancer Society', url: 'https://www.cancer.org', category: 'Health & Research', icon: genericNonprofitIcon },
+    { name: 'Susan G. Komen', url: 'https://www.komen.org', category: 'Health & Research', icon: genericNonprofitIcon },
+    { name: 'Bill & Melinda Gates Foundation', url: 'https://www.gatesfoundation.org', category: 'Foundations', icon: genericNonprofitIcon },
+    { name: 'Feeding America', url: 'https://www.feedingamerica.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'Oxfam', url: 'https://www.oxfam.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'CARE', url: 'https://www.care.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'Habitat for Humanity', url: 'https://www.habitat.org', category: 'Community & Development', icon: genericNonprofitIcon },
+    { name: 'The Salvation Army', url: 'https://www.salvationarmy.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'Goodwill Industries', url: 'https://www.goodwill.org', category: 'Community & Development', icon: genericNonprofitIcon },
+    { name: 'Boys & Girls Clubs of America', url: 'https://www.bgca.org', category: 'Children & Youth', icon: genericNonprofitIcon },
+    { name: 'Make-A-Wish Foundation', url: 'https://www.wish.org', category: 'Children & Youth', icon: genericNonprofitIcon },
+    { name: 'Special Olympics', url: 'https://www.specialolympics.org', category: 'Specialized', icon: genericNonprofitIcon },
+    { name: 'Khan Academy', url: 'https://www.khanacademy.org', category: 'Education & Media', icon: genericNonprofitIcon },
+    { name: 'NPR', url: 'https://www.npr.org', category: 'Education & Media', icon: genericNonprofitIcon },
+    { name: 'PBS', url: 'https://www.pbs.org', category: 'Education & Media', icon: genericNonprofitIcon },
+    { name: 'The Metropolitan Museum of Art', url: 'https://www.metmuseum.org', category: 'Arts & Culture', icon: genericNonprofitIcon },
+    { name: 'MoMA', url: 'https://www.moma.org', category: 'Arts & Culture', icon: genericNonprofitIcon },
+    { name: 'The Kennedy Center', url: 'https://www.kennedy-center.org', category: 'Arts & Culture', icon: genericNonprofitIcon },
+    { name: 'The Humane Society', url: 'https://www.humanesociety.org', category: 'Animal Welfare', icon: genericNonprofitIcon },
+    { name: 'ASPCA', url: 'https://www.aspca.org', category: 'Animal Welfare', icon: genericNonprofitIcon },
+    { name: 'Best Friends Animal Society', url: 'https://bestfriends.org', category: 'Animal Welfare', icon: genericNonprofitIcon },
+    { name: 'PETA', url: 'https://www.peta.org', category: 'Animal Welfare', icon: genericNonprofitIcon },
+    { name: 'charity: water', url: 'https://www.charitywater.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'Heifer International', url: 'https://www.heifer.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'United Way', url: 'https://www.unitedway.org', category: 'Humanitarian & Relief', icon: genericNonprofitIcon },
+    { name: 'Rotary International', url: 'https://www.rotary.org', category: 'Community & Development', icon: genericNonprofitIcon },
+    { name: 'Lions Clubs International', url: 'https://www.lionsclubs.org', category: 'Community & Development', icon: genericNonprofitIcon },
+    { name: 'The Carter Center', url: 'https://www.cartercenter.org', category: 'Civil & Human Rights', icon: genericNonprofitIcon },
+    { name: 'Ford Foundation', url: 'https://www.fordfoundation.org', category: 'Foundations', icon: genericNonprofitIcon },
+    { name: 'MacArthur Foundation', url: 'https://www.macfound.org', category: 'Foundations', icon: genericNonprofitIcon },
+    { name: 'Electronic Frontier Foundation (EFF)', url: 'https://www.eff.org', category: 'Civil & Human Rights', icon: genericNonprofitIcon },
+    { name: 'Wikimedia Foundation', url: 'https://wikimediafoundation.org', category: 'Education & Media', icon: genericNonprofitIcon },
+    { name: 'Mozilla Foundation', url: 'https://foundation.mozilla.org', category: 'Technology & Open Source', icon: genericNonprofitIcon },
+    { name: 'Apache Software Foundation', url: 'https://www.apache.org', category: 'Technology & Open Source', icon: genericNonprofitIcon },
+    { name: 'Linux Foundation', url: 'https://www.linuxfoundation.org', category: 'Technology & Open Source', icon: genericNonprofitIcon },
+    { name: 'Creative Commons', url: 'https://creativecommons.org', category: 'Technology & Open Source', icon: genericNonprofitIcon },
+    { name: 'Samasource', url: 'https://www.samasource.org', category: 'Community & Development', icon: genericNonprofitIcon },
+];

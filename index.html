@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Collections</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#f9fafb" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-bg': '#f9fafb',
+              'card-bg': '#ffffff',
+              'card-border': '#e5e7eb',
+              'text-primary': '#111827',
+              'text-secondary': '#6b7280',
+              'accent': '#38BDF8',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --brand-bg: #f9fafb;
+      }
+      body {
+        position: relative;
+        overflow-x: hidden;
+      }
+      body::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56, 189, 248, 0.1), transparent);
+        pointer-events: none;
+        z-index: 0;
+      }
+      #root {
+        position: relative;
+        z-index: 1;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .scroll-fade-container {
+          position: relative;
+      }
+      .scroll-fade-container::before,
+      .scroll-fade-container::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 2rem;
+        pointer-events: none;
+        z-index: 5;
+      }
+      .scroll-fade-container::before {
+        left: 0;
+        background: linear-gradient(to right, var(--brand-bg), transparent);
+      }
+      .scroll-fade-container::after {
+        right: 0;
+        background: linear-gradient(to left, var(--brand-bg), transparent);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then(registration => {
+            console.log('ServiceWorker registration successful with scope: ', registration.scope);
+          }).catch(err => {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

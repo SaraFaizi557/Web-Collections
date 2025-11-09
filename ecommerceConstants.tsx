@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericEcommerceIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+  </svg>
+);
+
+export const ECOMMERCE_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Amazon', url: 'https://www.amazon.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'eBay', url: 'https://www.ebay.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Alibaba', url: 'https://www.alibaba.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'AliExpress', url: 'https://www.aliexpress.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Walmart', url: 'https://www.walmart.com', category: 'Retail & Department', icon: genericEcommerceIcon },
+    { name: 'Target', url: 'https://www.target.com', category: 'Retail & Department', icon: genericEcommerceIcon },
+    { name: 'Best Buy', url: 'https://www.bestbuy.com', category: 'Electronics', icon: genericEcommerceIcon },
+    { name: 'Shopify', url: 'https://www.shopify.com/stores', category: 'Platforms', icon: genericEcommerceIcon },
+    { name: 'Etsy', url: 'https://www.etsy.com', category: 'Specialty & Niche', icon: genericEcommerceIcon },
+    { name: 'Zappos', url: 'https://www.zappos.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'ASOS', url: 'https://www.asos.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Shein', url: 'https://www.shein.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Myntra', url: 'https://www.myntra.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Flipkart', url: 'https://www.flipkart.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'JD.com', url: 'https://www.jd.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Taobao', url: 'https://www.taobao.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Rakuten', url: 'https://www.rakuten.co.jp', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'MercadoLibre', url: 'https://www.mercadolibre.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Lazada', url: 'https://www.lazada.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Shopee', url: 'https://www.shopee.com', category: 'Marketplaces', icon: genericEcommerceIcon },
+    { name: 'Newegg', url: 'https://www.newegg.com', category: 'Electronics', icon: genericEcommerceIcon },
+    { name: 'B&H Photo Video', url: 'https://www.bhphotovideo.com', category: 'Electronics', icon: genericEcommerceIcon },
+    { name: 'Apple Store', url: 'https://www.apple.com/shop', category: 'Electronics', icon: genericEcommerceIcon },
+    { name: 'Samsung Official Store', url: 'https://www.samsung.com/us/store/', category: 'Electronics', icon: genericEcommerceIcon },
+    { name: 'Nike', url: 'https://www.nike.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Adidas', url: 'https://www.adidas.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Puma', url: 'https://us.puma.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'Under Armour', url: 'https://www.underarmour.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'L.L.Bean', url: 'https://www.llbean.com', category: 'Fashion & Apparel', icon: genericEcommerceIcon },
+    { name: 'REI', url: 'https://www.rei.com', category: 'Specialty & Niche', icon: genericEcommerceIcon },
+    { name: 'Home Depot', url: 'https://www.homedepot.com', category: 'Home & Garden', icon: genericEcommerceIcon },
+    { name: 'Lowes', url: 'https://www.lowes.com', category: 'Home & Garden', icon: genericEcommerceIcon },
+    { name: 'Wayfair', url: 'https://www.wayfair.com', category: 'Home & Garden', icon: genericEcommerceIcon },
+    { name: 'IKEA', url: 'https://www.ikea.com/us/en/home/', category: 'Home & Garden', icon: genericEcommerceIcon },
+    { name: 'Overstock', url: 'https://www.overstock.com', category: 'Home & Garden', icon: genericEcommerceIcon },
+    { name: 'Chewy', url: 'https://www.chewy.com', category: 'Specialty & Niche', icon: genericEcommerceIcon },
+    { name: 'Petco', url: 'https://www.petco.com', category: 'Specialty & Niche', icon: genericEcommerceIcon },
+    { name: 'Sephora', url: 'https://www.sephora.com', category: 'Health & Beauty', icon: genericEcommerceIcon },
+    { name: 'Ulta Beauty', url: 'https://www.ulta.com', category: 'Health & Beauty', icon: genericEcommerceIcon },
+    { name: 'iHerb', url: 'https://www.iherb.com', category: 'Health & Beauty', icon: genericEcommerceIcon },
+    { name: 'GNC', url: 'https://www.gnc.com', category: 'Health & Beauty', icon: genericEcommerceIcon },
+    { name: 'Netflix', url: 'https://www.netflix.com', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Spotify', url: 'https://www.spotify.com', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Adobe Creative Cloud', url: 'https://www.adobe.com/creativecloud.html', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Microsoft Store', url: 'https://www.microsoft.com/store', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Steam', url: 'https://store.steampowered.com', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Origin / EA Store', url: 'https://www.ea.com/games', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Udemy', url: 'https://www.udemy.com', category: 'Digital Goods & Services', icon: genericEcommerceIcon },
+    { name: 'Fiverr', url: 'https://www.fiverr.com', category: 'Services', icon: genericEcommerceIcon },
+    { name: 'Upwork', url: 'https://www.upwork.com', category: 'Services', icon: genericEcommerceIcon },
+];

@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericTafsirIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5V19c1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5V5zM3 19c1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5V5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5v13z"/>
+  </svg>
+);
+
+export const QURAN_TAFSIR_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Quran.com', url: 'https://quran.com', category: 'Online Platforms', icon: genericTafsirIcon },
+    { name: 'Al-Quran.info', url: 'https://al-quran.info', category: 'Online Platforms', icon: genericTafsirIcon },
+    { name: 'Tafsir Ibn Kathir (English)', url: 'https://www.qtafsir.com', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Jalalayn', url: 'https://www.altafsir.com', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Mizan (English)', url: 'https://www.al-islam.org/mizan', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Tabari (English)', url: 'https://www.al-islam.org/tabari', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Qurtubi (English)', url: 'https://www.quranexplorer.com/tafsir/qurtubi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Sa’di (English)', url: 'https://www.quran.com/tafsir/saadi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Baghawi (English)', url: 'https://www.tafsir.com/baghawi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir Ibn Abbas', url: 'https://www.al-islam.org/tafsir-ibn-abbas', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Razi', url: 'https://www.tafsir.com/razi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Baydawi', url: 'https://www.tafsir.com/baydawi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Nasafi', url: 'https://www.tafsir.com/nasafi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Kashshaf', url: 'https://www.tafsir.com/kashshaf', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir.com - al-Jalalayn', url: 'https://www.tafsir.com/jalalayn', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Islamic Online University', url: 'https://www.iou.edu.qa', category: 'Educational Institutes', icon: genericTafsirIcon },
+    { name: 'Bayyinah Institute', url: 'https://www.bayyinah.com', category: 'Educational Institutes', icon: genericTafsirIcon },
+    { name: 'Al-Maktaba al-Shamela', url: 'https://www.shamela.ws', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Maktaba al-Waqfiyya', url: 'https://www.waqfeya.com', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Sunnah.com', url: 'https://sunnah.com', category: 'Hadith & Sunnah', icon: genericTafsirIcon },
+    { name: 'Hadith.com', url: 'https://hadith.com', category: 'Hadith & Sunnah', icon: genericTafsirIcon },
+    { name: 'Darul Uloom Deoband', url: 'https://www.darululoom-deoband.com', category: 'Educational Institutes', icon: genericTafsirIcon },
+    { name: 'Jamia Millia Islamia', url: 'https://www.jmi.ac.in/quran', category: 'Educational Institutes', icon: genericTafsirIcon },
+    { name: 'Al-Quran.info - Word-by-Word', url: 'https://al-quran.info/word', category: 'Tools & Resources', icon: genericTafsirIcon },
+    { name: 'Tanzil.net', url: 'https://tanzil.net', category: 'Tools & Resources', icon: genericTafsirIcon },
+    { name: 'Quran Explorer', url: 'https://quranexplorer.com', category: 'Online Platforms', icon: genericTafsirIcon },
+    { name: 'Tafsir Ibn Kathir (Urdu)', url: 'https://www.darsequran.com/tafsir-ibn-kathir', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir-e-Usmani (Urdu)', url: 'https://www.tafseer-usmani.com', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir-e-Maududi', url: 'https://www.quran.com/tafsir/maududi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Tafsir-e-Majidi (Urdu)', url: 'https://www.islamicbooks.info/tafseer-majidi', category: 'Major Tafsirs', icon: genericTafsirIcon },
+    { name: 'Quranic Arabic Corpus', url: 'https://corpus.quran.com', category: 'Tools & Resources', icon: genericTafsirIcon },
+    { name: 'The Noble Quran - KSU', url: 'https://quran.ksu.edu.sa', category: 'Online Platforms', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Mizan (Persian)', url: 'https://www.tafsirmizan.ir', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Tabari (Arabic)', url: 'https://www.quran4u.com/tafseer/tabari', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Jalalayn (Arabic)', url: 'https://www.quran4u.com/tafseer/jalalayn', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Ibn Kathir (Arabic)', url: 'https://www.quran4u.com/tafseer/ibnkathir', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Razi (Arabic)', url: 'https://www.quran4u.com/tafseer/razi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Qurtubi (Arabic)', url: 'https://www.quran4u.com/tafseer/qurtubi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Baghawi (Arabic)', url: 'https://www.quran4u.com/tafseer/baghawi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Kashshaf (Arabic)', url: 'https://www.quran4u.com/tafseer/kashshaf', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Nasafi (Arabic)', url: 'https://www.quran4u.com/tafseer/nasafi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Baydawi (Arabic)', url: 'https://www.quran4u.com/tafseer/baydawi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Suyuti (Arabic)', url: 'https://www.quran4u.com/tafseer/suyuti', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Zamakhshari (Arabic)', url: 'https://www.quran4u.com/tafseer/zamakhshari', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Tha’labi (Arabic)', url: 'https://www.quran4u.com/tafseer/tha labi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Al-Wahidi (Arabic)', url: 'https://www.quran4u.com/tafseer/wahidi', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Razi (PDF)', url: 'https://www.islamweb.net/en/library/index.php?lang=1&id=125', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Tafsir al-Qurtubi (PDF)', url: 'https://www.islamweb.net/en/library/index.php?lang=1&id=126', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Tafsir Ibn Kathir (PDF)', url: 'https://shamela.ws/book/1188', category: 'Libraries & Originals', icon: genericTafsirIcon },
+    { name: 'Tafsir Maududi (PDF)', url: 'https://www.quran.com/tafsir/maududi/pdf', category: 'Libraries & Originals', icon: genericTafsirIcon },
+];

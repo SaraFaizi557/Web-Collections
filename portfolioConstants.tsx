@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericPortfolioIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V6h5.17l2 2H20v10z"/>
+  </svg>
+);
+
+export const PORTFOLIO_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Paul Rand', url: 'https://www.paulrand.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Steve Jobs', url: 'https://stevejobs.com', category: 'Development & Tech', icon: genericPortfolioIcon },
+    { name: 'John Maeda', url: 'https://www.johnmaeda.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Jessica Walsh', url: 'https://jessicawalsh.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Mike Monteiro', url: 'https://mikemonteiro.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Yusuke Nakaya', url: 'https://www.yusukenukaya.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Brendan Dawes', url: 'https://www.brendandawes.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Tobias Van Schneider', url: 'https://tobiasvanschneider.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Lance Wyman', url: 'https://www.lancewyman.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Saul Bass', url: 'https://www.saulbass.org', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Felicity Hammond', url: 'https://www.felicityhammond.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'David Carson', url: 'https://www.davidcarson.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Nathalie du Pasquier', url: 'https://www.nathaliedupasquier.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Rian Hughes', url: 'https://rianhughes.co.uk', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Oliver Reichenstein', url: 'https://www.ia.net', category: 'Web Design', icon: genericPortfolioIcon },
+    { name: 'Eva Jiricna', url: 'https://www.eva-jiricna.cz', category: 'Architecture', icon: genericPortfolioIcon },
+    { name: 'Tadao Ando', url: 'https://www.ando-arch.com', category: 'Architecture', icon: genericPortfolioIcon },
+    { name: 'Zaha Hadid Architects', url: 'https://www.zaha-hadid.com', category: 'Architecture', icon: genericPortfolioIcon },
+    { name: 'Bjarke Ingels (BIG)', url: 'https://big.dk', category: 'Architecture', icon: genericPortfolioIcon },
+    { name: 'Drew Wilson', url: 'https://drewwilson.me', category: 'Development & Tech', icon: genericPortfolioIcon },
+    { name: 'Behance', url: 'https://www.behance.net', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Dribbble', url: 'https://dribbble.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'ArtStation', url: 'https://www.artstation.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Coroflot', url: 'https://www.coroflot.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Carbonmade', url: 'https://www.carbonmade.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Portfoliobox', url: 'https://www.portfoliobox.net', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Wix Portfolio', url: 'https://www.wix.com/portfolio', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Squarespace Portfolio', url: 'https://www.squarespace.com/portfolio-templates', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Webflow Showcase', url: 'https://webflow.com/marketplace', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Format', url: 'https://www.format.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Pixpa', url: 'https://www.pixpa.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Crevado', url: 'https://www.crevado.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'JournoPortfolio', url: 'https://www.journoportfolio.com', category: 'Writing & Journalism', icon: genericPortfolioIcon },
+    { name: 'About.me', url: 'https://about.me', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Carrd', url: 'https://carrd.co', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Notion Portfolio', url: 'https://www.notion.so/templates/portfolio', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'WordPress Portfolio', url: 'https://wordpress.org/themes/portfolio/', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Webflow Portfolio', url: 'https://webflow.com/templates/portfolio', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Canva Portfolio', url: 'https://www.canva.com/templates/portfolio/', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Adobe Portfolio', url: 'https://portfolio.adobe.com', category: 'Portfolio Platforms', icon: genericPortfolioIcon },
+    { name: 'Bryan E. Robinson', url: 'https://bryanerobinson.com', category: 'Writing & Journalism', icon: genericPortfolioIcon },
+    { name: 'Aarron Walter', url: 'https://aarronwalter.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Khoi Vinh', url: 'https://khoivinh.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Mariana Sánchez', url: 'https://marianasanchez.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Elena Goulet', url: 'https://elenagoulet.com', category: 'Photography', icon: genericPortfolioIcon },
+    { name: 'David Hockney', url: 'https://www.davidhockney.com', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Yayoi Kusama', url: 'https://www.yayoi-kusama.jp', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Olafur Eliasson', url: 'https://www.olafureliasson.net', category: 'Design & Art', icon: genericPortfolioIcon },
+    { name: 'Neri Oxman', url: 'https://www.media.mit.edu/people/neri/overview/', category: 'Architecture', icon: genericPortfolioIcon },
+    { name: 'Timo Arnall', url: 'https://www.timoarnall.com', category: 'Design & Art', icon: genericPortfolioIcon },
+];

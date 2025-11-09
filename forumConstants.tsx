@@ -1,0 +1,61 @@
+import React from 'react';
+import { WebsiteInfo } from './types';
+
+const genericForumIcon = (
+  <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+    <path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/>
+  </svg>
+);
+
+export const FORUM_WEBSITES_DATA: WebsiteInfo[] = [
+    { name: 'Reddit', url: 'https://www.reddit.com', category: 'General & Q&A', icon: genericForumIcon },
+    { name: 'Stack Overflow', url: 'https://stackoverflow.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Stack Exchange', url: 'https://stackexchange.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Quora', url: 'https://www.quora.com', category: 'General & Q&A', icon: genericForumIcon },
+    { name: 'GitHub Discussions', url: 'https://github.com/discussions', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Dev.to', url: 'https://dev.to', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Hashnode', url: 'https://hashnode.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Medium Communities', url: 'https://medium.com/communities', category: 'General & Q&A', icon: genericForumIcon },
+    { name: 'Discourse', url: 'https://discourse.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'WordPress.org Forums', url: 'https://wordpress.org/support/', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Ubuntu Forums', url: 'https://ubuntuforums.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Android Central', url: 'https://www.androidcentral.com/forums', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Apple Support Communities', url: 'https://discussions.apple.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Microsoft Community', url: 'https://answers.microsoft.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'XDA Developers', url: 'https://forum.xda-developers.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'The Shadownet', url: 'https://shadownet.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'CivFanatics', url: 'https://www.civfanatics.com', category: 'Gaming & Entertainment', icon: genericForumIcon },
+    { name: 'Steam Community', url: 'https://steamcommunity.com', category: 'Gaming & Entertainment', icon: genericForumIcon },
+    { name: 'RPG Maker Forums', url: 'https://forums.rpgmakerweb.com', category: 'Gaming & Entertainment', icon: genericForumIcon },
+    { name: 'Twitch Community Hubs', url: 'https://www.twitch.tv/directory', category: 'Gaming & Entertainment', icon: genericForumIcon },
+    { name: 'Pinterest Communities', url: 'https://www.pinterest.com/explore/', category: 'Hobbies & Interests', icon: genericForumIcon },
+    { name: 'Goodreads', url: 'https://www.goodreads.com/group', category: 'Hobbies & Interests', icon: genericForumIcon },
+    { name: 'LibraryThing', url: 'https://www.librarything.com', category: 'Hobbies & Interests', icon: genericForumIcon },
+    { name: 'FanFiction.net', url: 'https://www.fanfiction.net', category: 'Hobbies & Interests', icon: genericForumIcon },
+    { name: 'Archive of Our Own (AO3)', url: 'https://archiveofourown.org', category: 'Hobbies & Interests', icon: genericForumIcon },
+    { name: 'Reddit r/AskHistorians', url: 'https://www.reddit.com/r/AskHistorians', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Reddit r/Science', url: 'https://www.reddit.com/r/science', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Reddit r/AskReddit', url: 'https://www.reddit.com/r/AskReddit', category: 'General & Q&A', icon: genericForumIcon },
+    { name: 'Reddit r/Technology', url: 'https://www.reddit.com/r/technology', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Reddit r/Engineering', url: 'https://www.reddit.com/r/Engineering', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Physics Forums', url: 'https://www.physicsforums.com', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Math Stack Exchange', url: 'https://math.stackexchange.com', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Chemistry Stack Exchange', url: 'https://chemistry.stackexchange.com', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Biology Stack Exchange', url: 'https://biology.stackexchange.com', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'Cross Validated (Statistics)', url: 'https://stats.stackexchange.com', category: 'Science & Academia', icon: genericForumIcon },
+    { name: 'The Student Room', url: 'https://www.thestudentroom.co.uk', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Reddit r/Students', url: 'https://www.reddit.com/r/students', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Reddit r/LearnPython', url: 'https://www.reddit.com/r/learnpython', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Reddit r/learnmachinelearning', url: 'https://www.reddit.com/r/learnmachinelearning', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Khan Academy Community', url: 'https://www.khanacademy.org/computer-programming/discuss', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Coursera Community', url: 'https://www.coursera.org/learn/community', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'edX Community', url: 'https://discussions.edx.org', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Codecademy Forums', url: 'https://www.codecademy.com/forum', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'FreeCodeCamp Forum', url: 'https://forum.freecodecamp.org', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'W3Schools Community', url: 'https://www.w3schools.com/community', category: 'Education & Learning', icon: genericForumIcon },
+    { name: 'Mozilla Support Forum', url: 'https://support.mozilla.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Tor Project Forum', url: 'https://community.torproject.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'LinuxQuestions.org', url: 'https://www.linuxquestions.org', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'Super User', url: 'https://superuser.com', category: 'Technology & Development', icon: genericForumIcon },
+    { name: 'MetaFilter', url: 'https://www.metafilter.com', category: 'General & Q&A', icon: genericForumIcon },
+];

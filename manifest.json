@@ -1,0 +1,17 @@
+
+{
+  "name": "Web Collections",
+  "short_name": "Web Icons",
+  "description": "A curated collection of websites across various categories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
